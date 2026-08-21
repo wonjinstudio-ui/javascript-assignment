@@ -28,3 +28,7 @@ console.log("개봉일: " + releaseDate);
 console.log(`영화 제목: ${movieTitle}`);
 console.log(`평점: ${voteAverage}`);
 console.log(`개봉일: ${releaseDate}`);
+
+console.log(
+  `${movieTitle}는 ${releaseDate}에 개봉한 영화이며, 현재 평점은 ${voteAverage}점이고 ${voteCount}명이 평가했습니다.`,
+);
