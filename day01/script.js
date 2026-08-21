@@ -4,3 +4,10 @@ const voteCount = 32000;
 const popularityRate = 150.5;
 const releaseDate = "2014-11-05";
 const originalLanguage = "en";
+
+console.log(movieTitle);
+console.log(voteAverage);
+console.log(voteCount);
+console.log(popularityRate);
+console.log(releaseDate);
+console.log(originalLanguage);
