@@ -10,3 +10,9 @@ const moive = {
 console.log(moive.title);
 console.log(moive.voteAverage);
 console.log(moive.inFavorite);
+
+if (moive.voteAverage >= 8) {
+  console.log("추천 영화");
+} else {
+  console.log("일반 영화");
+}
