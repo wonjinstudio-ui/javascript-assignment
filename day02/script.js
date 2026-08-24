@@ -1,4 +1,4 @@
-const moive = {
+const movie = {
   id: 1,
   title: "인셉션",
   voteAverage: 8.4,
@@ -7,23 +7,23 @@ const moive = {
   isFavorite: false,
 };
 
-console.log(moive.title);
-console.log(moive.voteAverage);
-console.log(moive.isFavorite);
+console.log(movie.title);
+console.log(movie.voteAverage);
+console.log(movie.isFavorite);
 
-if (moive.voteAverage >= 8) {
+if (movie.voteAverage >= 8) {
   console.log("추천 영화");
 } else {
   console.log("일반 영화");
 }
 
-if (moive.voteAverage >= 8 && moive.voteCount >= 30000) {
+if (movie.voteAverage >= 8 && movie.voteCount >= 30000) {
   console.log("인기 추천 영화");
 } else {
   console.log("일반 영화");
 }
 
-const favoriteButtonText = moive.isFavorite ? "찜 해제" : "찜하기";
+const favoriteButtonText = movie.isFavorite ? "찜 해제" : "찜하기";
 console.log(favoriteButtonText);
 
 const movies = [
