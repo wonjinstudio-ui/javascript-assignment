@@ -4,12 +4,12 @@ const moive = {
   voteAverage: 8.4,
   voteCount: 35000,
   releaseDate: "2010-07-15",
-  inFavorite: false,
+  isFavorite: false,
 };
 
 console.log(moive.title);
 console.log(moive.voteAverage);
-console.log(moive.inFavorite);
+console.log(moive.isFavorite);
 
 if (moive.voteAverage >= 8) {
   console.log("추천 영화");
