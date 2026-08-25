@@ -20,8 +20,9 @@ movieCard.classList.add("border", "rounded", "p-3", "mb-2");
 movieList.append(movieCard);
 
 const getMovieMessage2 = getMovieMessage("인터스텔라", 8.7);
-const MovieCard2 = document.createElement("div");
-MovieCard2.textContent = getMovieMessage2;
-MovieCard2.classList.add("border", "rounded", "p-3", "mb-2");
-movieList.append(MovieCard2);
+const movieCard2 = document.createElement("div");
+movieCard2.textContent = getMovieMessage2;
+movieCard2.classList.add("border", "rounded", "p-3", "mb-2");
+movieList.append(movieCard2);
 
+// movieCard2.remove();
