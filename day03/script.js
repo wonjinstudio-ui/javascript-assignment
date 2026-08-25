@@ -9,3 +9,7 @@ console.log(getMovieMessage(title, voteAverage));
 
 const titleElement = document.querySelector(".title");
 titleElement.textContent = "오늘의 추천 영화";
+
+const descriptionElement = document.querySelector(".description");
+descriptionElement.classList.add("text-primary", "fw-bold");
+
