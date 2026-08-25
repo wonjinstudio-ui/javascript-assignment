@@ -13,3 +13,8 @@ titleElement.textContent = "오늘의 추천 영화";
 const descriptionElement = document.querySelector(".description");
 descriptionElement.classList.add("text-primary", "fw-bold");
 
+const movieList = document.querySelector("#movie-list");
+const movieCard = document.createElement("div");
+movieCard.textContent = getMovieMessage(title, voteAverage);
+movieCard.classList.add("border", "rounded", "p-3", "mb-2");
+movieList.append(movieCard);
