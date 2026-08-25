@@ -6,3 +6,6 @@ const title = "인셉션";
 const voteAverage = 8.4;
 
 console.log(getMovieMessage(title, voteAverage));
+
+const titleElement = document.querySelector(".title");
+titleElement.textContent = "오늘의 추천 영화";
