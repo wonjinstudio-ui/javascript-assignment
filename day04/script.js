@@ -12,7 +12,11 @@ const searchResult = document.querySelector("#search-result");
 searchForm.addEventListener("submit", (event) => {
   event.preventDefault();
 
-  const title = searchInput.value;
+  const title = searchInput.value.trim();
+
+  if (title === "") {
+    return;
+  }
 
   searchResult.textContent = `검색한 영화: ${title}`;
 });
