@@ -19,4 +19,6 @@ searchForm.addEventListener("submit", (event) => {
   }
 
   searchResult.textContent = `검색한 영화: ${title}`;
+
+  searchInput.value = "";
 });
