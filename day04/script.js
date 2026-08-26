@@ -22,3 +22,22 @@ searchForm.addEventListener("submit", (event) => {
 
   searchInput.value = "";
 });
+
+const movies = [
+  {
+    title: "인셉션",
+    voteAverage: 8.4,
+  },
+  {
+    title: "인터스텔라",
+    voteAverage: 8.7,
+  },
+  {
+    title: "다크 나이트",
+    voteAverage: 9.0,
+  },
+];
+
+movies.forEach((movie) => {
+  console.log(`${movie.title}의 평점은 ${movie.voteAverage}점입니다.`);
+});
