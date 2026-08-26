@@ -38,13 +38,11 @@ const movies = [
   },
 ];
 
-movies.forEach((movie) => {
-  console.log(`${movie.title}의 평점은 ${movie.voteAverage}점입니다.`);
-});
-
 const movieList = document.querySelector("#movie-list");
 
 movies.forEach((movie) => {
+  console.log(`${movie.title}의 평점은 ${movie.voteAverage}점입니다.`);
+
   const item = document.createElement("li");
   item.textContent = movie.title;
   movieList.append(item);
