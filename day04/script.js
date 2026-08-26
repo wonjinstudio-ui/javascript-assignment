@@ -4,3 +4,15 @@ const recommendResult = document.querySelector("#recommend-result");
 recommendButton.addEventListener("click", () => {
   recommendResult.textContent = "오늘의 추천 영화는 인셉션입니다.";
 });
+
+const searchForm = document.querySelector("#search-form");
+const searchInput = document.querySelector("#search-input");
+const searchResult = document.querySelector("#search-result");
+
+searchForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const title = searchInput.value;
+
+  searchResult.textContent = `검색한 영화: ${title}`;
+});
