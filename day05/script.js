@@ -34,3 +34,15 @@ const movieTitles = movies.map((movie) => {
 });
 
 console.log(movieTitles);
+
+const searchForm = document.querySelector("#search-form");
+const searchInput = document.querySelector("#search-input");
+const searchResult = document.querySelector("#search-result");
+
+searchForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const trimToLowercase = searchInput.value.trim().toLowerCase();
+
+  searchResult.textContent = `검색어: ${trimToLowercase}`;
+});
