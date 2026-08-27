@@ -28,3 +28,9 @@ const highRatedMovies = movies.filter((movie) => {
 });
 
 console.log(highRatedMovies);
+
+const movieTitles = movies.map((movie) => {
+  return movie.title;
+});
+
+console.log(movieTitles);
