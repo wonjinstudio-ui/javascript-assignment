@@ -16,3 +16,9 @@ const movies = [
     voteAverage: 7.3,
   },
 ];
+
+const foundMovie = movies.find((movie) => {
+  return movie.title === "인터스텔라";
+});
+
+console.log(`${foundMovie.title}의 평점은 ${foundMovie.voteAverage}점 입니다.`);
