@@ -42,7 +42,11 @@ const searchResult = document.querySelector("#search-result");
 searchForm.addEventListener("submit", (event) => {
   event.preventDefault();
 
-  const trimToLowercase = searchInput.value.trim().toLowerCase();
+  const keyword = searchInput.value.trim().toLowerCase();
 
-  searchResult.textContent = `검색어: ${trimToLowercase}`;
+  if (keyword === "") {
+    return;
+  }
+
+  searchResult.textContent = `검색어: ${keyword}`;
 });
