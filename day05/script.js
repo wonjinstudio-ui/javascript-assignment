@@ -22,3 +22,9 @@ const foundMovie = movies.find((movie) => {
 });
 
 console.log(`${foundMovie.title}의 평점은 ${foundMovie.voteAverage}점 입니다.`);
+
+const highRatedMovies = movies.filter((movie) => {
+  return movie.voteAverage >= 8.5;
+});
+
+console.log(highRatedMovies);
