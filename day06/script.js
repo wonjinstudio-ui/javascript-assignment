@@ -5,4 +5,7 @@ const movie = {
   isAdult: false,
 };
 
+const movieJson = JSON.stringify(movie);
 
+console.log(movieJson);
+console.log(typeof movieJson);
