@@ -27,3 +27,7 @@ console.log(director);
 
 const directorName = movie.detail?.director ?? "감독 정보 없음";
 console.log(directorName);
+
+const { vote_count } = movie;
+console.log(vote_count || 100);
+console.log(vote_count ?? 100);
