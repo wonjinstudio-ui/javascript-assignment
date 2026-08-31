@@ -21,3 +21,6 @@ console.log(movieTitle);
 const [firstGenre, secondGenre] = genres;
 console.log(firstGenre);
 console.log(secondGenre);
+
+const director = movie.detail?.director;
+console.log(director);
