@@ -9,3 +9,8 @@ const movie = {
 };
 
 const genres = ["Drama", "Thriller", "Crime"];
+
+const { title, vote_average } = movie;
+
+console.log(`제목: ${title}`);
+console.log(`평점: ${vote_average}`);
