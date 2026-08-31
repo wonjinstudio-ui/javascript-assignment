@@ -14,3 +14,6 @@ const { title, vote_average } = movie;
 
 console.log(`제목: ${title}`);
 console.log(`평점: ${vote_average}`);
+
+const { title: movieTitle } = movie;
+console.log(movieTitle);
