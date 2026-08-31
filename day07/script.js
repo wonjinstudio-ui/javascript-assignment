@@ -24,3 +24,6 @@ console.log(secondGenre);
 
 const director = movie.detail?.director;
 console.log(director);
+
+const directorName = movie.detail?.director ?? "감독 정보 없음";
+console.log(directorName);
