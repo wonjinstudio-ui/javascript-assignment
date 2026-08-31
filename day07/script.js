@@ -17,3 +17,7 @@ console.log(`평점: ${vote_average}`);
 
 const { title: movieTitle } = movie;
 console.log(movieTitle);
+
+const [firstGenre, secondGenre] = genres;
+console.log(firstGenre);
+console.log(secondGenre);
